@@ -1,0 +1,33 @@
+Image sources
+
+danglo-logo-wide.svg, danglo-logo.svg, favicon.svg, danglo-logo.png
+  Redrawn from the client's flyer. Mr Daniel to approve before the site goes live.
+
+hero-1.webp
+  Still at 38.2s from the client's video "WhatsApp Video 2026-12-22 at 7.28.50 PM.mp4" (duplex estate),
+  cropped and enlarged 2x. Permission to use on the site: to be confirmed.
+
+Gallery photos: stills from the client's videos, cropped to remove captions and enlarged.
+Permission to use: to be confirmed. File | crop w:h:x:y | second | video time (22 Dec 2026):
+  plots-peter-odili-1.webp | 360:270:0:205 | 19.5s | 7.20.45 PM
+  plots-peter-odili-2.webp | 360:270:0:196 | 22.5s | 7.20.45 PM
+  estate-trans-amadi-1.webp | 576:432:0:420 | 82.5s | 7.28.50 PM
+  estate-trans-amadi-2.webp | 576:432:0:380 | 25.5s | 7.28.50 PM
+  estate-trans-amadi-3.webp | 576:432:0:520 | 91.5s | 7.28.50 PM
+  estate-trans-amadi-4.webp | 576:432:0:400 | 58.5s | 7.28.50 PM
+  warehouse-stadium-road-1.webp | 350:262:0:200 | 16.85s | 7.43.55 PM
+  warehouse-stadium-road-2.webp | 350:262:0:190 | 12.25s | 7.43.55 PM
+  plots-gra-phase-4-1.webp | 320:240:0:80 | 26s | 7.44.02 PM
+  plots-gra-phase-4-2.webp | 320:240:0:150 | 20s | 7.44.02 PM
+  mall-aba-road-1.webp | 368:276:0:130 | 0s | 7.44.08 PM
+  mall-aba-road-2.webp | 340:255:14:222 | 48s | 7.44.08 PM
+
+Videos (added 28 December 2026, client gave permission): compressed copies of the client's videos, originals in Videos/.
+  media/plots-peter-odili.mp4 (7.20.45 PM), media/estate-trans-amadi.mp4 (7.28.50 PM),
+  media/plots-gra-phase-4.mp4 (7.44.02 PM), media/mall-aba-road.mp4 (7.44.08 PM). Posters: same names, .webp.
+  The estate video is not re-compressed (re-encoding made it larger).
+  Not added: 7.43.55 PM (Stadium Road property not confirmed).
+
+img/hero-gate.webp: hero photo on laptops, still at 98.33s from "7.28.50 PM" video (estate gate), cropped and enlarged 2x.
+
+media/hero-loop.mp4 (phones only): from "7.28.50 PM" video, 94.75-96.9s (street), 97.55-98.8s (gate), 91.6-94.1s (pool), cropped 576x432, half speed with in-between frames (11.6s).

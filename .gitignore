@@ -1,0 +1,15 @@
+Videos/
+_private/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+content.md
+.env*
+.dev.vars*
+*.xlsx
+*.csv
+*.docx
+*.pdf
+node_modules/
+.wrangler/
+upload.bat
